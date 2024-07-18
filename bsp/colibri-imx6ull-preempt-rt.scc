@@ -1,0 +1,7 @@
+define KMACHINE colibri-imx6ull
+define KARCH arm
+define KTYPE preempt-rt
+
+include cfg/base/base.scc
+include cfg/armhf/armhf.scc
+include cfg/preempt-rt/preempt-rt.scc

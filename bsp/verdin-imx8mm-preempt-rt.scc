@@ -1,0 +1,7 @@
+define KMACHINE verdin-imx8mm
+define KARCH arm
+define KTYPE preempt-rt
+
+include cfg/base/base.scc
+include cfg/arm64/arm64.scc
+include cfg/preempt-rt/preempt-rt.scc

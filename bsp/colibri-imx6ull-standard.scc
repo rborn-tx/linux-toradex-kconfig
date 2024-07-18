@@ -1,0 +1,6 @@
+define KMACHINE colibri-imx6ull
+define KARCH arm
+define KTYPE standard
+
+include cfg/base/base.scc
+include cfg/armhf/armhf.scc
