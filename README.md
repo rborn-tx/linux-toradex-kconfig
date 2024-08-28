@@ -24,22 +24,22 @@ follow the steps below:
 
    For `armhf` architecture:
    ```bash
-   ./scripts/merge_config.sh base.cfg armhf.cfg
+   ./scripts/kconfig/merge_config.sh base.cfg armhf.cfg
    ```
 
    For `arm64` architecture:
    ```bash
-   ./scripts/merge_config.sh base.cfg arm64.cfg
+   ./scripts/kconfig/merge_config.sh base.cfg arm64.cfg
    ```
 
    If `preempt-rt` is required for armhf:
    ```bash
-   ./scripts/merge_config.sh base.cfg armhf.cfg preempt-rt.cfg
+   ./scripts/kconfig/merge_config.sh base.cfg armhf.cfg preempt-rt.cfg
    ```
 
    If `preempt-rt` is required for arm64:
    ```bash
-   ./scripts/merge_config.sh base.cfg arm64.cfg preempt-rt.cfg
+   ./scripts/kconfig/merge_config.sh base.cfg arm64.cfg preempt-rt.cfg
    ```
 
 4. **Build the Kernel:**
