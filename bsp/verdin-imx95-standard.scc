@@ -1,0 +1,6 @@
+define KMACHINE verdin-imx95
+define KARCH arm
+define KTYPE standard
+
+include cfg/base/base.scc
+include cfg/arm64/arm64.scc
