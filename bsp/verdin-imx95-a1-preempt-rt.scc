@@ -1,5 +1,0 @@
-define KMACHINE verdin-imx95-a1
-define KARCH arm
-define KTYPE preempt-rt
-
-include verdin-imx95-preempt-rt.scc
